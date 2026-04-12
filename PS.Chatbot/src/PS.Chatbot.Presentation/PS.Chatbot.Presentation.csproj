@@ -10,7 +10,6 @@
     <Folder Include="Abstractions\" />
     <Folder Include="Controllers\" />
     <Folder Include="Controllers\Message\" />
-    <Folder Include="Controllers\Test\" />
     <Folder Include="Extension\" />
     <Folder Include="Middlewares\" />
   </ItemGroup>
