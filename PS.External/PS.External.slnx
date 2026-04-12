@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PS.External.App/PS.External.App.csproj" />
+    <Project Path="src/PS.External.Application/PS.External.Application.csproj" />
+    <Project Path="src/PS.External.Common/PS.External.Common.csproj" />
+    <Project Path="src/PS.External.Domain/PS.External.Domain.csproj" />
+    <Project Path="src/PS.External.Presentation/PS.External.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PS.External.UnitTests/PS.External.UnitTests.csproj" />
+  </Folder>
+</Solution>

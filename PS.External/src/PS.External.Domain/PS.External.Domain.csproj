@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Modules\Authentication\" />
+    <Folder Include="Modules\Authentication\Entities\" />
+    <Folder Include="Modules\Authentication\Enums\" />
+    <Folder Include="Modules\Tickets\" />
+    <Folder Include="Modules\Tickets\Entities\" />
+    <Folder Include="Modules\Tickets\Enums\" />
+  </ItemGroup>
+
+</Project>

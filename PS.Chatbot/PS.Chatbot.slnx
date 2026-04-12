@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PS.Chatbot.App/PS.Chatbot.App.csproj" />
+    <Project Path="src/PS.Chatbot.Application/PS.Chatbot.Application.csproj" />
+    <Project Path="src/PS.Chatbot.Common/PS.Chatbot.Common.csproj" />
+    <Project Path="src/PS.Chatbot.Domain/PS.Chatbot.Domain.csproj" />
+    <Project Path="src/PS.Chatbot.Presentation/PS.Chatbot.Presentation.csproj" />
+  </Folder>
+</Solution>

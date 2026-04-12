@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Extension\" />
+    <Folder Include="Modules\Bot\" />
+    <Folder Include="Modules\Bot\DTOs\" />
+    <Folder Include="Modules\Bot\Interfaces\" />
+    <Folder Include="Modules\Bot\Services\" />
+    <Folder Include="Modules\Bot\UseCases\" />
+    <Folder Include="Modules\Conversation\DTOs\" />
+    <Folder Include="Modules\Conversation\Interfaces\" />
+    <Folder Include="Modules\Conversation\Service\" />
+    <Folder Include="Modules\External\Models\" />
+    <Folder Include="Modules\External\Interfaces\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PS.Chatbot.Common\PS.Chatbot.Common.csproj" />
+    <ProjectReference Include="..\PS.Chatbot.Domain\PS.Chatbot.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
