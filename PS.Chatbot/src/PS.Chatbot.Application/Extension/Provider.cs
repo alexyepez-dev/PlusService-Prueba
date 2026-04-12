@@ -4,7 +4,6 @@ using PS.Chatbot.Application.Modules.Bot.Services;
 using PS.Chatbot.Application.Modules.Bot.UseCases;
 using PS.Chatbot.Application.Modules.Conversation.Interfaces;
 using PS.Chatbot.Application.Modules.Conversation.Service;
-using PS.Chatbot.Application.Modules.External.Service;
 
 namespace PS.Chatbot.Application.Extension;
 

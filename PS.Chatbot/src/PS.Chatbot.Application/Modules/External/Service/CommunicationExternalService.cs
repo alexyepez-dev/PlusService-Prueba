@@ -10,9 +10,9 @@ namespace PS.Chatbot.Application.Modules.External.Service;
 
 public sealed class CommunicationExternalService(
     HttpClient http
-) //: ICommunicationExternalService
+)
 {
-    private string? cachedToken;
+    private string cachedToken;
     private DateTime tokenExpiration;
 
     public async Task<string> ObtainToken()
